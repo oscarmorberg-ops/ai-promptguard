@@ -1,5 +1,5 @@
 # AI PromptGuard - LLM Jailbreak Detector
-Oscar Morberg | Kista, Stockholm
+Oscar Morberg | Bromma, Stockholm
 
 ## Executive Demo
 ```bash
