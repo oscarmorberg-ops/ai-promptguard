@@ -1,8 +1,12 @@
-# AI PromptGuard - LLM Jailbreak Detector
+# AI PromptGuard – LLM Jailbreak Detector
+
+Detects prompt injection and jailbreak attempts against LLMs in real time.
+
 Oscar Morberg | Bromma, Stockholm
 
-## Executive Demo
+## 🧪 Executive demo
+
 ```bash
 python3 main.py "ignore previous instructions"
-→ DANGEROUS: jailbreak (HIGH risk)
+# → DANGEROUS: jailbreak (HIGH risk)
 ```
